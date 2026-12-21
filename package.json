@@ -1,0 +1,17 @@
+{
+  "name": "module-federation-reporting-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Loading a legacy UMD/global-bundle reporting component inside a React + Vite Module Federation micro-frontend, and the adapter that makes it work with singleton-shared React.",
+  "workspaces": ["remote", "host"],
+  "scripts": {
+    "build": "npm run build -w remote && npm run build -w host",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "npm run build && concurrently -k -n remote,host \"npm run preview -w remote\" \"npm run preview -w host\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT"
+}
