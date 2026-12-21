@@ -1,0 +1,18 @@
+:root { font-family: system-ui, sans-serif; color: #1f2328; background: #f6f8fa; }
+main { max-width: 760px; margin: 40px auto; padding: 0 20px; }
+h1 { font-size: 1.6rem; margin-bottom: 4px; }
+.lead { color: #57606a; }
+code { background: #eaeef2; padding: 1px 5px; border-radius: 4px; }
+.toggle { display: flex; gap: 8px; margin: 20px 0; }
+.toggle button { padding: 8px 14px; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; cursor: pointer; }
+.toggle button.active { background: #0969da; border-color: #0969da; color: #fff; }
+.panel { background: #fff; border: 1px solid #d0d7de; border-radius: 8px; padding: 16px 20px; }
+.tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: #eaeef2; margin-left: 4px; }
+.tag.naive { background: #ffebe9; color: #cf222e; }
+.tag.adapter { background: #dafbe1; color: #1a7f37; }
+.error { color: #cf222e; }
+.ok { color: #1a7f37; }
+.lrv-title { font-weight: 600; margin: 12px 0 8px; }
+.lrv table { border-collapse: collapse; width: 100%; }
+.lrv th, .lrv td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #eaeef2; }
+.lrv tfoot td { font-weight: 600; }
